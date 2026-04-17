@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ご相談・ご予約 | 彩灯り 介護美容</title>
+  <meta name="description" content="彩灯りへのご相談・ご予約はLINE・電話で受け付けています。対応エリアは西明石・大久保・土山・加古川・東加古川。初めての方もお気軽にどうぞ。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Noto+Serif+JP:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    /* Contact page specific styles */
+    .contact-hero {
+      padding-top: 140px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ========== Header ========== -->
+  <header class="site-header" role="banner">
+    <a href="index.html" class="site-header__logo" aria-label="彩灯り トップへ">彩灯り</a>
+    <div class="site-header__actions">
+      <a href="#contact-cta" class="pill-link--header">ご予約</a>
+      <button class="menu-circle" aria-label="メニューを開く" aria-expanded="false" aria-controls="navDrawer">
+        <span class="menu-circle__lines" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Navigation Drawer -->
+  <nav class="nav-drawer" id="navDrawer" aria-label="サイトナビゲーション">
+    <ul class="nav-drawer__list" role="list">
+      <li class="nav-drawer__item">
+        <a href="index.html" class="nav-drawer__link">
+          トップ <span class="nav-en">Home</span>
+        </a>
+      </li>
+      <li class="nav-drawer__item">
+        <a href="service.html" class="nav-drawer__link">
+          サービス <span class="nav-en">Service</span>
+        </a>
+      </li>
+      <li class="nav-drawer__item">
+        <a href="company.html" class="nav-drawer__link">
+          わたしたちについて <span class="nav-en">Company</span>
+        </a>
+      </li>
+      <li class="nav-drawer__item">
+        <a href="contact.html" class="nav-drawer__link">
+          ご相談・ご予約 <span class="nav-en">Contact</span>
+        </a>
+      </li>
+    </ul>
+    <div class="nav-drawer__contact">
+      <p class="nav-drawer__contact-label">Contact</p>
+      <a href="#contact-cta" class="pill-cta">ご相談はこちら</a>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ========== Contact Hero ========== -->
+    <section class="contact-hero" aria-label="コンタクトページメインビジュアル">
+      <div class="contact-hero__inner">
+
+        <!-- Big copy -->
+        <div class="contact-hero__big-copy" aria-label="Let's talk with Irodori">
+          <span class="contact-hero__line fade-up">LET'S</span>
+          <span class="contact-hero__line fade-up" data-delay="100">TALK</span>
+          <span class="contact-hero__line fade-up" data-delay="200">WITH</span>
+        </div>
+
+        <!-- Badge -->
+        <div class="contact-hero__badge fade-up" data-delay="300" aria-hidden="true">
+          LINE<br>TEL
+        </div>
+
+        <!-- Subtitle -->
+        <p class="contact-hero__subtitle fade-up" data-delay="400">
+          電話・LINEで、いつでもお気軽にご相談いただけます。<br>
+          初めての方も、まずはお話を聞かせてください。
+        </p>
+
+      </div>
+    </section>
+
+    <!-- ========== Contact Body ========== -->
+    <section class="contact-body" id="contact-cta" aria-labelledby="contact-body-heading">
+      <div class="contact-body__inner">
+
+        <span class="contact-eyebrow fade-up">CONTACT</span>
+        <h1 class="contact-body__title fade-up" id="contact-body-heading" data-delay="100">
+          ご相談・ご予約は<br>お気軽にどうぞ。
+        </h1>
+        <p class="contact-body__lead fade-up" data-delay="200">
+          施術内容・料金・対応エリアなど、どんなことでも<br>
+          まずはLINEまたはお電話にてお気軽にご連絡ください。
+        </p>
+
+        <!-- CTA Cards -->
+        <div class="contact-cta-cards fade-up" data-delay="300">
+
+          <a href="#" class="contact-cta-card" aria-label="LINEで相談する（準備中）">
+            <div class="contact-cta-card__icon contact-cta-card__icon--line" aria-hidden="true">
+              <!-- LINE icon (simplified SVG) -->
+              <svg width="26" height="26" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M13 2C7.477 2 3 6.032 3 11c0 2.7 1.32 5.12 3.4 6.8L5.5 22l4.68-2.4C10.73 19.86 11.86 20 13 20c5.523 0 10-4.032 10-9S18.523 2 13 2z" fill="white"/>
+                <path d="M8.5 12.5H10V10H8.5v2.5zm3.75 0H14V10h-1.75v2.5zm3.75 0H17.5V10H16v2.5z" fill="#06C755"/>
+              </svg>
+            </div>
+            <div class="contact-cta-card__info">
+              <p class="contact-cta-card__label">LINE</p>
+              <p class="contact-cta-card__text">LINEで相談する</p>
+            </div>
+            <span class="contact-cta-card__arrow" aria-hidden="true">›</span>
+          </a>
+
+          <a href="tel:078-000-0000" class="contact-cta-card" aria-label="電話で相談する 078-000-0000">
+            <div class="contact-cta-card__icon contact-cta-card__icon--phone" aria-hidden="true">
+              <!-- Phone icon -->
+              <svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M6.6 9.8a13.4 13.4 0 005.6 5.6l1.8-1.8a.9.9 0 011-.2 10.4 10.4 0 003.2 1 .9.9 0 01.8.9V18a.9.9 0 01-.9.9C8.6 18.9 3.1 13.4 3.1 6.5A.9.9 0 014 5.6h2.7a.9.9 0 01.9.8 10.4 10.4 0 001 3.2.9.9 0 01-.2 1L6.6 9.8z" fill="white"/>
+              </svg>
+            </div>
+            <div class="contact-cta-card__info">
+              <p class="contact-cta-card__label">TEL</p>
+              <p class="contact-cta-card__text">078-000-0000</p>
+            </div>
+            <span class="contact-cta-card__arrow" aria-hidden="true">›</span>
+          </a>
+
+        </div>
+
+        <!-- CTA buttons row -->
+        <div style="display:flex; flex-direction:column; gap:14px; align-items:center; margin-top: 32px;">
+          <a href="#" class="pill-cta pill-cta--line fade-up" data-delay="400">LINEで相談する</a>
+          <a href="tel:078-000-0000" class="pill-cta pill-cta--phone fade-up" data-delay="500">電話で相談する</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========== Contact Info ========== -->
+    <div class="curve-top" aria-hidden="true">
+      <svg viewBox="0 0 390 56" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+        <path d="M0,0 Q195,56 390,0 L390,56 L0,56 Z" fill="#F6E7EE"/>
+      </svg>
+    </div>
+
+    <section class="contact-info-section" aria-labelledby="contact-info-heading">
+      <div class="contact-info-section__inner">
+
+        <div class="section-heading">
+          <span class="section-heading__eyebrow fade-up">Information</span>
+          <h2 class="section-heading__title fade-up" id="contact-info-heading" data-delay="100">Info</h2>
+          <span class="section-heading__title-ja fade-up" data-delay="150">基本情報</span>
+        </div>
+
+        <dl class="info-list" role="list">
+
+          <div class="info-item fade-up" data-delay="100">
+            <dt class="info-item__label">営業時間</dt>
+            <dd class="info-item__value">
+              平日 9:00〜18:00<br>
+              土曜 9:00〜15:00<br>
+              <small style="font-size:12px; color: var(--c-text-mid);">日曜・祝日定休（要相談）</small>
+            </dd>
+          </div>
+
+          <div class="info-item fade-up" data-delay="200">
+            <dt class="info-item__label">対応エリア</dt>
+            <dd class="info-item__value">
+              西明石・大久保・土山<br>
+              加古川・東加古川<br>
+              <small style="font-size:12px; color: var(--c-text-mid);">上記以外のエリアはご相談ください</small>
+            </dd>
+          </div>
+
+          <div class="info-item fade-up" data-delay="300">
+            <dt class="info-item__label">対応施設</dt>
+            <dd class="info-item__value">
+              ご自宅・高齢者施設・<br>デイサービスセンターなど
+            </dd>
+          </div>
+
+          <div class="info-item fade-up" data-delay="400">
+            <dt class="info-item__label">ご予約方法</dt>
+            <dd class="info-item__value">
+              LINE・お電話にてご予約ください。<br>
+              初回は無料でご相談をお受けしています。
+            </dd>
+          </div>
+
+          <div class="info-item fade-up" data-delay="500">
+            <dt class="info-item__label">支払い方法</dt>
+            <dd class="info-item__value">
+              現金・PayPay・銀行振込<br>
+              <small style="font-size:12px; color: var(--c-text-mid);">施術後のお支払いも対応しています</small>
+            </dd>
+          </div>
+
+        </dl>
+
+      </div>
+    </section>
+
+    <!-- ========== FAQ ========== -->
+    <div class="curve-bottom" aria-hidden="true">
+      <svg viewBox="0 0 390 56" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+        <path d="M0,56 Q195,0 390,56 L390,0 L0,0 Z" fill="#F6E7EE"/>
+      </svg>
+    </div>
+
+    <section style="background: var(--c-off-white); padding: var(--sp-xl) var(--content-px) var(--sp-2xl);" aria-labelledby="faq-heading">
+      <div style="max-width: var(--max-content); margin-inline: auto;">
+
+        <div class="section-heading">
+          <span class="section-heading__eyebrow fade-up">FAQ</span>
+          <h2 class="section-heading__title fade-up" id="faq-heading" data-delay="100">Q &amp; A</h2>
+          <span class="section-heading__title-ja fade-up" data-delay="150">よくあるご質問</span>
+        </div>
+
+        <div style="display:flex; flex-direction:column; gap: 28px; margin-top: var(--sp-xl);">
+
+          <div class="fade-up" data-delay="100" style="padding-bottom: 24px; border-bottom: 1px solid var(--c-light-pink);">
+            <p style="font-family: var(--font-mincho); font-size: 15px; font-weight: 400; color: var(--c-text-dark); margin-bottom: 10px; letter-spacing: 0.06em;">
+              Q. 初めて利用するのですが、どうすればよいですか？
+            </p>
+            <p style="font-family: var(--font-mincho); font-size: 13.5px; line-height: 2.1; color: var(--c-text-mid);">
+              まずはLINEまたはお電話でお気軽にご連絡ください。初回は無料で状況のヒアリングをさせていただき、ご希望に合わせたプランをご提案します。
+            </p>
+          </div>
+
+          <div class="fade-up" data-delay="200" style="padding-bottom: 24px; border-bottom: 1px solid var(--c-light-pink);">
+            <p style="font-family: var(--font-mincho); font-size: 15px; font-weight: 400; color: var(--c-text-dark); margin-bottom: 10px; letter-spacing: 0.06em;">
+              Q. 認知症のある家族でも利用できますか？
+            </p>
+            <p style="font-family: var(--font-mincho); font-size: 13.5px; line-height: 2.1; color: var(--c-text-mid);">
+              はい、ご利用いただけます。看護師が状態を確認しながら、無理なく安心して受けていただける施術を心がけています。事前にご家族から状況をお聞かせください。
+            </p>
+          </div>
+
+          <div class="fade-up" data-delay="300" style="padding-bottom: 24px; border-bottom: 1px solid var(--c-light-pink);">
+            <p style="font-family: var(--font-mincho); font-size: 15px; font-weight: 400; color: var(--c-text-dark); margin-bottom: 10px; letter-spacing: 0.06em;">
+              Q. 施設に入居していても利用できますか？
+            </p>
+            <p style="font-family: var(--font-mincho); font-size: 13.5px; line-height: 2.1; color: var(--c-text-mid);">
+              はい、可能です。施設側との調整が必要な場合がありますので、詳しくはご相談ください。施設単位でのご依頼も承っております。
+            </p>
+          </div>
+
+          <div class="fade-up" data-delay="400">
+            <p style="font-family: var(--font-mincho); font-size: 15px; font-weight: 400; color: var(--c-text-dark); margin-bottom: 10px; letter-spacing: 0.06em;">
+              Q. 複数のメニューを組み合わせることはできますか？
+            </p>
+            <p style="font-family: var(--font-mincho); font-size: 13.5px; line-height: 2.1; color: var(--c-text-mid);">
+              もちろんです。例えばメイク＋ハンドケア、ネイル＋ヘアセットなど、ご希望の組み合わせに対応しています。まずはお気軽にご相談ください。
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== Footer ========== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="site-footer__inner">
+      <p class="site-footer__logo">彩灯り</p>
+      <p class="site-footer__tagline">Irodori Care — 介護美容訪問サービス</p>
+      <nav class="site-footer__nav" aria-label="フッターナビゲーション">
+        <a href="index.html">トップ</a>
+        <a href="service.html">サービス</a>
+        <a href="company.html">わたしたちについて</a>
+        <a href="contact.html">ご相談・ご予約</a>
+      </nav>
+      <p class="site-footer__area">
+        対応エリア：西明石・大久保・土山・加古川・東加古川
+      </p>
+      <p class="site-footer__copy">&copy; 2024 彩灯り. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
