@@ -1,12 +1,48 @@
 /* ==========================================
    彩灯り (Irodori Care) - main.js
-   Lightweight JS: header state, menu, fade-up, hero parallax
+   Lightweight JS: loading, header, menu, fade-up, hero parallax
    ========================================== */
 
 (function () {
   'use strict';
 
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ------------------------------------------
+     0. Loading screen
+  ------------------------------------------ */
+  var loader = document.getElementById('site-loading');
+
+  if (loader) {
+    // Bar animation takes 1.4s (delay 0.5s + duration 1.4s = 1.9s total)
+    // Wait at least that long before hiding
+    var MIN_DISPLAY = 1900;
+    var startTime = Date.now();
+
+    function hideLoader() {
+      var elapsed = Date.now() - startTime;
+      var wait = Math.max(0, MIN_DISPLAY - elapsed);
+      setTimeout(function () {
+        loader.classList.add('is-hidden');
+        // Remove from DOM after fade-out transition (0.7s)
+        setTimeout(function () {
+          if (loader.parentNode) loader.parentNode.removeChild(loader);
+        }, 750);
+      }, wait);
+    }
+
+    // Hide after all resources (images) are loaded
+    if (document.readyState === 'complete') {
+      hideLoader();
+    } else {
+      window.addEventListener('load', hideLoader);
+    }
+
+    // Hard fallback: never block the user more than 5s
+    setTimeout(function () {
+      loader.classList.add('is-hidden');
+    }, 5000);
+  }
 
   /* ------------------------------------------
      1. Header scroll state
